@@ -62,7 +62,7 @@ I'm open to collaborating on:
 - Technical writing and knowledge sharing.
 - Community-focused technology initiatives.
 
-- **Twitter/X:** [@mRGoogleorg](https://twitter.com/mRGoogleorg)
+- **Twitter/X:** [@aFRICAUniteapp](https://twitter.com/aFRICAUniteapp)
 - **Email:** [donaldmwachongomwamburi@gmail.com](mailto:donaldmwachongomwamburi@gmail.com)
 - **Africa Unite:** [africaunite.app](https://africaunite.app)
 
